@@ -1,0 +1,14 @@
+# Logs and data produced by the scripts
+*.log
+*.csv
+*.bak
+*_backup/
+
+# Windows
+Thumbs.db
+desktop.ini
+
+# Editors
+.vscode/
+.idea/
+*.swp
